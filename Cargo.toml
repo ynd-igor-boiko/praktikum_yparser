@@ -1,0 +1,11 @@
+[package]
+name = "ypbank_converter"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+
+
+[[bin]]
+path = 'src/bin/comparer.rs'
+name = 'ypbank_compare'
