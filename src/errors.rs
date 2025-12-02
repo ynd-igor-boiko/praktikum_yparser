@@ -2,7 +2,7 @@ use std::fmt;
 
 /// Represents errors that can occur during parsing, validation, or processing
 /// of transaction records in different file formats (CSV, TXT, BIN).
-#[derive(Debug)]
+#[derive(Debug/* thiserror::Error */)]
 pub enum ParserErrors {
     /// Raised when the provided file format string is invalid.
     /// Example: parsing `"xml"` when only `"csv"`, `"txt"`, or `"bin"` are supported.

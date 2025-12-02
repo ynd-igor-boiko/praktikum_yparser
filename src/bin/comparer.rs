@@ -7,6 +7,7 @@ use ypbank_converter::format_processing::file_format::FileFormat;
 use ypbank_converter::model::Table;
 
 fn run() -> Result<(), Box<dyn Error>> {
+    // неплохо, отлично переизобретнный велосипед) в след раз используй готовое решение например clap
     let args: Vec<String> = env::args().skip(1).collect();
     let ivalid_command_text = "Expected command: ypbank_compare --file1 <file_1_path> --format1 <format1> --file2 <file_2_path> --format2 <format2>";
 

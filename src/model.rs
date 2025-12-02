@@ -3,7 +3,7 @@ use std::collections::HashMap;
 use std::ops::{Deref, DerefMut};
 use std::str::FromStr;
 
-pub(crate) const MAGIC: u32 = 0x5950424E;
+pub(crate) const MAGIC: u32 = 0x5950424E; // 🔥
 
 /// Represents a type of financial operation.
 ///
